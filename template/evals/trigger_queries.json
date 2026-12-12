@@ -1,0 +1,6 @@
+[
+  {"query": "TODO a realistic request that names the job directly", "should_trigger": true},
+  {"query": "TODO a casual request that describes the need without naming it", "should_trigger": true},
+  {"query": "TODO a near-miss: shares words with this skill but needs a different job", "should_trigger": false},
+  {"query": "TODO another near-miss, e.g. the job your 'Not for' line points elsewhere", "should_trigger": false}
+]
